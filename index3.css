@@ -1,0 +1,72 @@
+body{
+    background-color: rgb(48, 48, 48);
+}
+.top-header{
+    display: flex;
+    justify-content: left;
+    padding: 1;
+}
+.top-header a{
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    width: 300px
+}
+.top-header span{
+    color: green;
+}
+.product-list {
+    background-color: rgb(27, 27, 27);
+    color: grey;
+    width: 300px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: 100;
+    font-size: small;
+    padding: 10px;
+}
+.homepage{
+    background-color: rgb(0, 0, 0);
+    color: white;
+    width: 1800px;
+    height: 1110px;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+}
+.logo h1{
+    font-size: 50px;
+    margin-left: 500px;
+}
+.logo a{
+    text-decoration: none;
+    color:white;
+    font-weight: lighter;
+    margin-top: 45px;
+    margin-right: 500px;
+}
+.links{
+    display:flex;
+    align-items: center;
+    gap: 40px;
+}
+.links nav ul li{
+    display:flex;
+    list-style: none;                    
+    gap: 40px;
+    text-align: center;
+    margin-left: 400px;
+}
+.links nav ul li a{
+    font-weight: lighter;
+    font-size: larger;
+    text-decoration: none; 
+    color: rgb(184, 182, 182);
+}
+.links nav ul li a:hover{
+    color: white;
+}
+hr{
+    color: grey;
+}

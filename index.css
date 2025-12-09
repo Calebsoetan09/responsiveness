@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.top-header{
+    display:flex;
+    justify-content: left;
+    gap: 40px;
+    background-color: rgb(44, 44, 44);
+}
+.switcher a{
+    text-decoration: none;
+}
+.switcher h1{
+    color: white;
+}
+.switcher span{
+    color: green;
+}
+.product-list{
+    display: flex;
+    border-style: solid;
+    border: 1px;
+    width: 200px;
+    background-color:black;
+    color: grey;
+}
+.product-list h1{
+    font-weight: lighter;
+    font-size: 25px;
+    padding-left: 40px;
+    padding-bottom: 1px;
+    padding-top: 5px
+}
+.header-one{
+    display: flex;
+    justify-content: space-between;
+    background-color: darkblue;
+    height: 5px;
+    padding: 20px;
+    color: grey;
+}
+.header-two{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    height: 60px;
+    padding: 0 40px;
+}
+.first-header-left{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.first-header-right{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.second-header-left{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    word-spacing: 0;
+}
+
+.second-header-right nav ul{
+    display: flex;
+    list-style: none;
+    text-align: center;
+    gap: 40px;
+    margin-top: 50px;
+}
+.second-header-right nav ul li a{
+    text-decoration: none;
+}
+
+h1 span{
+    color: rgb(4, 96, 233);
+}
+h1{
+    text-align: center;
+    margin-bottom: 1px;
+    font-weight: bold;
+}
+p{
+    font-weight: bolder;
+    color: grey;
+    font-size: larger;
+    text-align: center;
+    margin-top: 1px;
+}
+.image{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB_jj8aqqRlkT-E4bHMCf0_lO97NChPP-KNg&s');
+    background-image: url('https://www.executivegrapevine.com/uploads/articles/featured-open-plan-office.jpg');
+    background-repeat: none;
+    background-size: cover;
+    height: 900px;
+}
+.text h1{
+    color: white;
+    font-size: 50px;
+}
+.text{
+    list-style: none;
+    text-align: left;
+    margin-top: 200px;
+}
+.button{
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100px;
+    background-color: white;
+    text-align: center;
+    margin-left: 600px;
+}
+.button:hover{
+    background-color: lightgray;
+}
+.button a{
+    text-decoration: none;
+    color: rgb(7, 113, 199);
+    font-size: large;
+    font-weight: bold;
+}
+
+
+
+
+
+

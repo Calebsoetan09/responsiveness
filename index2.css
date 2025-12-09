@@ -1,0 +1,411 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.top-header{
+    height: 60px;
+    display: flex;
+    justify-content: left;
+    gap: 20px;
+    background-color: rgb(54, 54, 54);
+    position: static;
+    margin-bottom: 20px;
+}
+.switcher{
+    align-content: center;
+    justify-content: center;
+}
+.switcher h2{
+    font-weight: lighter;
+}
+.switcher a{
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+.switcher span{
+    color: green;
+}
+.product-list{
+    align-content: center;
+    background-color: rgb(31, 31, 31);
+    width: 150px;
+    position: sticky;
+}
+.product-list h3{
+    color: grey;
+    font-size: 25px;
+    font-weight: lighter;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.title-and-search{
+    display: flex;
+    justify-content: space-between;
+}
+.second-header{
+    max-width: 1200px;
+    width: 80%;
+    margin: 0 auto; 
+}
+.name{ 
+    font-size: 30px;
+    margin-left: 60px;
+    margin-bottom: 40px;
+}
+.name h2{
+    font-weight: lighter;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 50px;
+}
+.name:hover{
+    color: greenyellow;
+}
+input{
+    border-radius: 25px;
+    border-style: outset;
+    border-width: 1px;
+    border-color: rgb(238, 236, 236);
+    height: 50px;
+    width: 250px;
+    font-size: larger;
+    box-shadow: inset;
+    background-color: rgb(255, 255, 255);
+}
+.search-bar{
+    margin-left: 900px;
+}
+.nav-links ul{
+    display: flex;
+    gap: 60px;
+    margin-left: 60px;
+    margin-bottom: 20px;
+    list-style: none;
+}
+.nav-links ul li a{
+    font-size: 20px;
+    font-weight: lighter;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+    color: rgb(15, 15, 15);
+}
+.homepage{
+    margin-left: 100px;
+}
+.editors-pick .editors-pick-section .editors-pick-section-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1200px;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    background-color: rgb(235, 235, 235);
+}
+.editors-pick-image{
+    background-image: url('https://images.unsplash.com/photo-1694607094118-c3b355947edd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHBpY3R1cmUlMjBvZiUyMG1hbiUyMGNvb2tpbmclMjBwb3J0cmFpdHxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+}
+.headline-section .headline-section-container{
+    display: grid;
+    grid-template-columns: 70% 30%;
+    max-width: 1200px;
+    width: 80%;
+    margin: 0 auto;
+    gap: 20px;
+}
+.editor-pick-headline-title a{
+    text-decoration: none;
+    color: black;
+}
+.sub-heading{
+    margin-bottom: 30px;
+    text-decoration: underline;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.editor-headline{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+.headline-list-section-container-one{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+    margin-bottom: 20px;
+    background-color: rgb(226, 226, 226);
+    width: 300px;
+}
+.headline-list-image-one{ 
+    background-image: url('https://media.istockphoto.com/id/2152850288/photo/visitor-in-historical-museum-looking-at-art-object.jpg?s=612x612&w=0&k=20&c=KejhMAQo7gEU6y4GaosObdGhzpfBM9YKgjg56ytNNv8=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 120px;
+    width: 120px;
+}
+.headline-list-section-container-two{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+    margin-bottom: 20px;
+
+}
+.headline-list-image-two{ 
+    background-image: url('https://images.unsplash.com/photo-1666979303152-d1678dc0eefa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8ZmVtYWxlJTIwcGFydHklMjBtb2RlbCUyMHBvcnRyYWl0fGVufDB8fDB8fHww');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 120px;
+    width: 120px;
+}
+.headline-list-section-container-three{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.headline-list-image-three{ 
+    background-image: url('https://images.unsplash.com/photo-1694607094118-c3b355947edd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHBpY3R1cmUlMjBvZiUyMG1hbiUyMGNvb2tpbmclMjBwb3J0cmFpdHxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 120px;
+    width: 120px;
+}
+
+.trending-section-container-one , .trending-section-container-two , .trending-section-container-three , .trending-section-container-four{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 350px;
+}
+.trending-write-up{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-bottom: 40px;
+}
+.trending-number{
+    color: rgb(207, 207, 207);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 40px;
+}
+
+.second-editors-pick-image{
+    background-image: url('https://media.istockphoto.com/id/2152850288/photo/visitor-in-historical-museum-looking-at-art-object.jpg?s=612x612&w=0&k=20&c=KejhMAQo7gEU6y4GaosObdGhzpfBM9YKgjg56ytNNv8=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 500px;
+}
+.politics-business{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 80%;
+    gap: 40px;
+}
+.second-headline-list-section-container-one{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+}
+.second-headline-list-image-one{ 
+    background-image: url('https://media.istockphoto.com/id/2152850288/photo/visitor-in-historical-museum-looking-at-art-object.jpg?s=612x612&w=0&k=20&c=KejhMAQo7gEU6y4GaosObdGhzpfBM9YKgjg56ytNNv8=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    margin-bottom: 20px;
+}
+.second-headline-list-section-container-two{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+    margin-bottom: 20px;
+
+}
+.second-headline-list-image-two{ 
+    background-image: url('https://images.unsplash.com/photo-1666979303152-d1678dc0eefa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8ZmVtYWxlJTIwcGFydHklMjBtb2RlbCUyMHBvcnRyYWl0fGVufDB8fDB8fHww');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+}
+.second-headline-list-section-container-three{
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+.second-headline-list-image-three{ 
+    background-image: url('https://images.unsplash.com/photo-1694607094118-c3b355947edd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHBpY3R1cmUlMjBvZiUyMG1hbiUyMGNvb2tpbmclMjBwb3J0cmFpdHxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+}
+.third-headline-list{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    max-width: 1200px;
+    width: 80%;
+    margin: 0 auto;
+    gap: 100px;
+}
+.recent-news-section-container-one{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 40px;
+    margin-bottom: 40px;
+    width: 900px;
+}
+.recent-news-image-one{
+    background-image: url('https://media.istockphoto.com/id/1652227141/photo/running-fluffy-pembroke-welsh-corgi-puppy.jpg?s=612x612&w=0&k=20&c=aVrsPGgBfHKNOK8UxRsYHWgyaxRB8uperbDcYxMAOgc=');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 180px;
+    width: 280px;
+
+}
+.recent-news-section-container-two{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 40px;
+    margin-bottom: 40px;
+    width: 900px;
+}
+.recent-news-image-two{
+    background-image: url('https://images.unsplash.com/photo-1694607094118-c3b355947edd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fG1hbiUyMGNvb2tpbmclMjBwb3J0cmFpdHxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 180px;
+    width: 280px;
+}
+.recent-news-section-container-three{
+    display: grid;
+    grid-template-columns: 60% 40%;
+    gap: 40px;
+    margin-bottom: 40px;
+    width: 900px;
+}
+.recent-news-image-three{
+    background-image: url('https://images.unsplash.com/photo-1694607094118-c3b355947edd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fG1hbiUyMGNvb2tpbmclMjBwb3J0cmFpdHxlbnwwfHwwfHx8MA%3D%3D');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 250px;
+    width: 280px;
+}
+.popular-posts-section-container-one , .popular-posts-section-container-two , .popular-posts-section-container-three , .popular-posts-section-container-four{
+    display: flex;
+    justify-content: left;
+    margin-bottom: 20px;
+    gap: 20px;
+    width: 300px;
+}
+.popular-posts-number{
+    color: rgb(207, 207, 207);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+}
+.read-more a{
+    text-decoration: none;
+    color: greenyellow;
+}
+.read-more a:hover{
+    color: green;                          
+}
+.switcher-name{
+    font-size: 35px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 20px;
+}
+
+.product-list-name{
+    font-size: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: lighter;
+    margin-left: 20px;
+    color: grey;
+}
+.editor-pick-headline-title{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 35px;
+    font-weight: lighter;
+    margin-bottom: 50px;
+    margin-top: 40px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.editor-pick-headline-paragraph{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    font-weight: lighter;
+    margin-bottom: 60px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.editor-pick-headline-author{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.editor-pick-headline-date{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bolder;
+    color: rgb(182, 178, 178);
+    margin-left: 40px;
+    margin-right: 40px;
+}
+.editor-pick-headline-sub-heading{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+    color: grey;
+}
+.headline-title{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.headline-paragraph{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    color: rgb(151, 149, 149);
+    margin-bottom: 20px;
+}
+.headline-author{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+.headline-date{
+    font-size: 15px;
+    margin-bottom: 10px;
+    color: grey;
+}
+.headline-sub-heading{
+    font-size: 25px;
+    text-decoration: underline;
+    font-weight: lighter;
+    margin-bottom: 60px;
+}
+.second-editor-pick-headline-sub-heading{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+    color: grey;
+    margin-bottom: 40px;
+}
